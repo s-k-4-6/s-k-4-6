@@ -1,187 +1,281 @@
 
-<h1 align="center">Hi 👋, I'm Saran Karthik PS</h1>
+<!-- ================= HERO SECTION ================= -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00C9FF&height=190&section=header&text=Saran%20Karthik%20PS&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Python%20%7C%20AI%2FML&descAlignY=60&animation=fadeIn" width="100%"/>
+</p>
 
 <h3 align="center">
-  Associate Software Engineer | Python Full Stack Developer | AI/ML Enthusiast
+  Building Solutions Through Code, AI & Creativity
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Python+%26+Django+Developer;AI+%26+Computer+Vision+Enthusiast;Data+Annotation+%26+QA;Building+Projects+%7C+Always+Learning" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+%26+Django+Developer;AI+%26+Computer+Vision+Enthusiast;AI%2FML+Data+Quality+Professional;Always+Learning+%7C+Always+Building" />
 </p>
 
 <p align="center">
   <a href="https://saran-karthik-46.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/🌐_Portfolio-00C9FF?style=for-the-badge&labelColor=101828"/>
   </a>
   <a href="https://www.linkedin.com/in/sarankarthik46">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="mailto:sarankarthikparthipan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 🚀 About Me
+<!-- ================= ABOUT ================= -->
 
-Aspiring **Associate Software Engineer** with a foundation in Python Full Stack Development and experience supporting AI/ML projects through data annotation and quality assurance.
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
-- 💻 Python Full Stack Development
-- 🌱 Django, SQL and Web Development
-- 🤖 AI & Computer Vision projects using YOLOv11
-- 🧠 AI/ML Data Annotation and Quality Assurance
-- ⚙️ Knowledge of Agile Methodologies and SDLC
-- 🎓 B.E. Computer Science and Engineering – 2024
-- 📍 Chennai, India
-
----
-
-## 🛠️ Technical Skills
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql,php,git,github,vscode,wordpress&theme=dark" />
+<p align="center">
+  I'm an aspiring <b>Associate Software Engineer</b> with a background in
+  Python Full Stack Development and practical experience in AI/ML data
+  annotation and quality assurance.
 </p>
 
-**Programming:** Python
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Web Development:** HTML, CSS, JavaScript
+**⚡ Professional Profile**
 
-**Frameworks:** Django
+- Python Full Stack Development
+- Django and SQL
+- AI & Computer Vision
+- Image and Video Data Annotation
+- AI/ML Dataset Quality Assurance
 
-**Database:** SQL, MySQL
+</td>
+<td width="50%" valign="top">
 
-**AI & Computer Vision:** YOLOv11, OpenAI API
+**🎯 Quick Information**
 
-**Annotation Tools:** V7 Darwin, CVAT, Multimango, Kitaboo
+- 🎓 B.E. Computer Science – 2024
+- 🏢 Associate at Hurix Systems
+- 📍 Chennai, India
+- 💡 Interested in Software & AI
+- 🌐 Portfolio Developer
 
-**Methodologies:** Agile, SDLC
-
-**Soft Skills:** Teamwork, Time Management, Adaptability, Accountability, Problem Solving
+</td>
+</tr>
+</table>
 
 ---
 
-## 💼 Work Experience
+<!-- ================= TECH STACK ================= -->
 
-### 🏢 Hurix Systems Private Limited
+<h2 align="center">⚙️ TECHNOLOGIES & TOOLS</h2>
+
+<p align="center"><b>PROGRAMMING & DEVELOPMENT</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,php,mysql&theme=dark" />
+</p>
+
+<p align="center"><b>DEVELOPMENT TOOLS</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/YOLOv11-Computer%20Vision-6C5CE7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OpenAI-API-412991?style=for-the-badge&logo=openai"/>
+  <img src="https://img.shields.io/badge/V7-Darwin-00A896?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CVAT-Annotation-FF9800?style=for-the-badge"/>
+</p>
+
+---
+
+<!-- ================= EXPERIENCE ================= -->
+
+<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
+
+<h3>🏢 Hurix Systems Private Limited</h3>
 
 **Associate | November 2025 – Present**
 
-**AI/ML Data Annotation & Quality Assurance**
+<code>AI/ML DATA ANNOTATION & QUALITY ASSURANCE</code>
 
-- Hands-on experience with V7 Darwin and CVAT for image and video annotation.
-- Worked on bounding boxes, polygons, segmentation and keypoints.
-- Managed large-scale datasets with accuracy and quality checks.
-- Performed text, image and structured data annotation using Multimango.
-- Conducted QA validation to support reliable AI/ML model training.
-- Worked on skeleton annotation and airborne skier datasets.
-- Used Kitaboo for eBook structuring, reading order and layout validation.
+- Working with V7 Darwin and CVAT for image and video annotation.
+- Handling bounding boxes, polygons, segmentation and keypoints.
+- Managing structured datasets and performing quality validation.
+- Working with Multimango for text, image and structured data annotation.
+- Supporting AI/ML model development through dataset QA.
+- Experience with skeleton annotation and airborne skier datasets.
+- Using Kitaboo for eBook structuring and layout validation.
 
 ---
 
-## 💻 Internship Experience
+<h2 align="center">🚀 INTERNSHIP EXPERIENCE</h2>
 
-### RAAGAA Value Add Technologies Pvt Ltd, Chennai
+<h3>RAAGAA Value Add Technologies Pvt Ltd</h3>
 
 **Intern | July 2025 – October 2025**
 
-**🏸 Badminton Membership Chatbot**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Developed an AI-powered chatbot using HTML, CSS and OpenAI API.
-- Integrated GPay payment functionality.
-- Implemented email confirmation and MySQL chat storage.
+<h3>🏸 Badminton Membership Chatbot</h3>
 
-**🎾 Pickleball Object Detection System**
+- AI chatbot using OpenAI API.
+- GPay payment integration.
+- Email confirmation.
+- MySQL chat storage.
 
-- Built an object detection system using YOLOv11.
-- Tracked bat, ball and players in real time.
-- Implemented video analytics and annotated result exports.
+</td>
+<td width="50%" valign="top">
 
-**🌐 WordPress Webpage Development**
+<h3>🎾 Pickleball Detection</h3>
 
-- Developed responsive webpages using WordPress Gutenberg.
-- Customized plugins for tab navigation and image display.
-- Implemented interactive layouts and smooth content transitions.
+- YOLOv11 object detection.
+- Bat, ball and player tracking.
+- Video analytics.
+- Annotated video exports.
 
----
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-## 📌 Projects
+<h3>🌐 WordPress Webpage Development</h3>
 
-### 🏥 Explainable AI in Healthcare
+- Responsive webpage development using Gutenberg.
+- Plugin customization, tabs and image display.
+- Interactive layouts and transitions.
 
-- Explored Explainable AI to improve transparency and trust.
-- Focused on interpretable AI models for clinical decision-making.
-- Considered accountability and compliance.
-
-**Technologies:** Python, Decision Trees, HTML, CSS, JavaScript
-
-### ☁️ Data Leakage Detection Using Cloud Computing
-
-- Implemented a system to track data access anomalies.
-- Focused on improving data security and monitoring.
-- Reduced unauthorized access incidents by 40%.
-
-**Technologies:** PHP, JavaScript, HTML, CSS, Cloud Computing
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎓 Education
+<!-- ================= PROJECTS ================= -->
+
+<h2 align="center">🧩 FEATURED PROJECTS</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏥 Explainable AI in Healthcare</h3>
+
+Exploring interpretable AI models for transparency and trust in clinical decision-making.
+
+**Tech Stack**
+
+`Python` `Decision Trees` `HTML` `CSS` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>☁️ Data Leakage Detection</h3>
+
+Cloud-based monitoring system designed to detect unauthorized data access anomalies.
+
+**Tech Stack**
+
+`PHP` `JavaScript` `HTML` `CSS` `Cloud Computing`
+
+**Project Result:** Reduced unauthorized access incidents by 40%.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= EDUCATION ================= -->
+
+<h2 align="center">🎓 EDUCATION</h2>
 
 | Qualification | Institution | Year |
 |:---|:---|:---:|
 | B.E. Computer Science & Engineering | Panimalar Institute of Technology | 2020–2024 |
-| Higher Secondary (12th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2019–2020 |
-| SSLC (10th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2017–2018 |
-
-**CGPA:** 7.89
-
----
-
-## 🏆 Certifications
-
-- 🐍 Python Full Stack Development – QSpiders (August 2024)
-- ☁️ Cloud Computing Internship – DLK Tech (August 2022)
-- ☕ Java Development – Greens Technology (October 2023)
-- 📊 Business Intelligence Using Power BI – Skill Nation (August 2024)
-
-
-## 📊 GitHub Statistics
+| HSC | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2019–2020 |
+| SSLC | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2017–2018 |
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=s-k-46&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=s-k-46&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://img.shields.io/badge/CGPA-7.89-00C9FF?style=for-the-badge"/>
 </p>
 
 ---
 
-## 🔥 GitHub Contribution Streak
+<!-- ================= CERTIFICATIONS ================= -->
+
+<h2 align="center">🏆 CERTIFICATIONS</h2>
+
+<table>
+<tr>
+<td>🐍 Python Full Stack Development</td>
+<td>QSpiders</td>
+<td>August 2024</td>
+</tr>
+<tr>
+<td>📊 Business Intelligence Using Power BI</td>
+<td>Skill Nation</td>
+<td>August 2024</td>
+</tr>
+<tr>
+<td>☕ Java Development</td>
+<td>Greens Technology</td>
+<td>October 2023</td>
+</tr>
+<tr>
+<td>☁️ Cloud Computing Internship</td>
+<td>DLK Tech</td>
+<td>August 2022</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= CURRENT FOCUS ================= -->
+
+<h2 align="center">🌱 CURRENTLY EXPLORING</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=s-k-46&theme=radical&hide_border=true&border_radius=12" height="200"/>
+  <img src="https://img.shields.io/badge/Advanced-Django-092E20?style=flat-square&logo=django"/>
+  <img src="https://img.shields.io/badge/AI-Integration-412991?style=flat-square&logo=openai"/>
+  <img src="https://img.shields.io/badge/Computer-Vision-6C5CE7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Python-Development-3776AB?style=flat-square&logo=python"/>
 </p>
 
+<p align="center">
+  Focused on expanding my development skills and exploring practical AI applications.
+</p>
 
+---
 
-## 🤝 Connect With Me
+<!-- ================= CONTACT ================= -->
 
-<p align="left">
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<p align="center">
   <a href="https://github.com/s-k-46">
-    <img src="https://skillicons.dev/icons?i=github" height="40"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sarankarthik46">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  &nbsp;&nbsp;
   <a href="mailto:sarankarthikparthipan@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <b>✨ Thanks for visiting my GitHub profile! ✨</b>
+  <b>💬 Open to learning, collaboration and new opportunities.</b>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=s-k-46&label=Profile%20Views&color=00F7FF&style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=s-k-46&label=PROFILE+VIEWS&color=00C9FF&style=flat-square"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301B70,100:00C9FF&height=100&section=footer" width="100%"/>
 </p>

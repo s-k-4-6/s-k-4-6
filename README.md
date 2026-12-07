@@ -1,17 +1,20 @@
 
-<h1 align="center">Hi 👋, I'm Saran Karthik</h1>
-<h3 align="center">Aspiring Associate Software Engineer | Python Full Stack Developer</h3>
+<h1 align="center">Hi 👋, I'm Saran Karthik PS</h1>
+
+<h3 align="center">
+  Associate Software Engineer | Python Full Stack Developer | AI/ML Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Django+Developer;AI+%26+Data+Annotation+Enthusiast;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Python+%26+Django+Developer;AI+%26+Computer+Vision+Enthusiast;Data+Annotation+%26+QA;Building+Projects+%7C+Always+Learning" />
 </p>
 
 <p align="center">
-  <a href="https://saran-karthik-ps.vercel.app/">
+  <a href="https://saran-karthik-46.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/sarankarthik46">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:sarankarthikparthipan@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -22,103 +25,132 @@
 
 ## 🚀 About Me
 
-- 💻 Aspiring Associate Software Engineer
-- 🌱 Currently learning **Advanced Django & AI Integration**
-- 🤖 Worked on **YOLOv11 Object Detection Projects**
-- 🧠 Experience in **AI Data Annotation & QA**
-- 📫 Reach me at: **sarankarthikparthipan@gmail.com**
-- 🌐 Portfolio: [Portfolio](https://saran-karthik-ps.vercel.app/)
-- 🔗 LinkedIn: [sarankarthik46](https://www.linkedin.com/in/sarankarthik46)
+Aspiring **Associate Software Engineer** with a foundation in Python Full Stack Development and experience supporting AI/ML projects through data annotation and quality assurance.
+
+- 💻 Python Full Stack Development
+- 🌱 Django, SQL and Web Development
+- 🤖 AI & Computer Vision projects using YOLOv11
+- 🧠 AI/ML Data Annotation and Quality Assurance
+- ⚙️ Knowledge of Agile Methodologies and SDLC
+- 🎓 B.E. Computer Science and Engineering – 2024
+- 📍 Chennai, India
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql,php,git,github,vscode,wordpress" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YOLOv11-111F68?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-</p>
+**Programming:** Python
+
+**Web Development:** HTML, CSS, JavaScript
+
+**Frameworks:** Django
+
+**Database:** SQL, MySQL
+
+**AI & Computer Vision:** YOLOv11, OpenAI API
+
+**Annotation Tools:** V7 Darwin, CVAT, Multimango, Kitaboo
+
+**Methodologies:** Agile, SDLC
+
+**Soft Skills:** Teamwork, Time Management, Adaptability, Accountability, Problem Solving
+
+---
+
+## 💼 Work Experience
+
+### 🏢 Hurix Systems Private Limited
+**Associate | November 2025 – Present**
+
+**AI/ML Data Annotation & Quality Assurance**
+
+- Hands-on experience with V7 Darwin and CVAT for image and video annotation.
+- Worked on bounding boxes, polygons, segmentation and keypoints.
+- Managed large-scale datasets with accuracy and quality checks.
+- Performed text, image and structured data annotation using Multimango.
+- Conducted QA validation to support reliable AI/ML model training.
+- Worked on skeleton annotation and airborne skier datasets.
+- Used Kitaboo for eBook structuring, reading order and layout validation.
+
+---
+
+## 💻 Internship Experience
+
+### RAAGAA Value Add Technologies Pvt Ltd, Chennai
+**Intern | July 2025 – October 2025**
+
+**🏸 Badminton Membership Chatbot**
+- Developed an AI-powered chatbot using HTML, CSS and OpenAI API.
+- Integrated GPay payment functionality.
+- Implemented email confirmation and MySQL chat storage.
+
+**🎾 Pickleball Object Detection System**
+- Built an object detection system using YOLOv11.
+- Tracked bat, ball and players in real time.
+- Implemented video analytics and annotated result exports.
+
+**🌐 WordPress Webpage Development**
+- Developed responsive webpages using WordPress Gutenberg.
+- Customized plugins for tab navigation and image display.
+- Implemented interactive layouts and smooth content transitions.
 
 ---
 
 ## 📌 Projects
 
-### 🏸 Badminton Membership Chatbot
+### 🏥 Explainable AI in Healthcare
+- Explored Explainable AI to improve transparency and trust.
+- Focused on interpretable AI models for clinical decision-making.
+- Considered accountability and compliance.
 
-> AI-powered membership chatbot with payment and email integration.
-
-- AI-powered chatbot with OpenAI API integration
-- Payment integration using GPay
-- Email confirmation & MySQL chat storage
-
-### 🎾 Pickleball Object Detection System
-
-> Computer vision project built using YOLOv11.
-
-- Built using **YOLOv11**
-- Real-time tracking of bat, ball, and players
-- Video analytics with annotated export
+**Technologies:** Python, Decision Trees, HTML, CSS, JavaScript
 
 ### ☁️ Data Leakage Detection Using Cloud Computing
+- Implemented a system to track data access anomalies.
+- Focused on improving data security and monitoring.
+- Reduced unauthorized access incidents by 40%.
 
-> Cloud-based data security monitoring system.
-
-- Detected unauthorized data access anomalies
-- Improved data security monitoring
-
-### 🏥 Explainable AI in Healthcare
-
-> Exploring transparency and interpretability in AI models.
-
-- Focused on interpretable AI models
-- Improved transparency in clinical decision-making
+**Technologies:** PHP, JavaScript, HTML, CSS, Cloud Computing
 
 ---
 
-## 💼 Experience
+## 🎓 Education
 
-### 🏢 Hurix Systems Private Limited
+| Qualification | Institution | Year |
+|---|---|---|
+| B.E. Computer Science & Engineering | Panimalar Institute of Technology | 2020–2024 |
+| Higher Secondary (12th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2019–2020 |
+| SSLC (10th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2017–2018 |
 
-**Associate**
-
-- Image & Video Annotation using **V7 Darwin and CVAT**
-- Bounding Boxes, Segmentation, Keypoints
-- QA validation for AI/ML datasets
-- Skeleton & airborne skier annotation projects
+**CGPA:** 7.89
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Certifications
+
+- 🐍 Python Full Stack Development – QSpiders (August 2024)
+- ☁️ Cloud Computing Internship – DLK Tech (August 2022)
+- ☕ Java Development – Greens Technology (October 2023)
+- 📊 Business Intelligence Using Power BI – Skill Nation (August 2024)
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=s-k-46&show_icons=true&theme=tokyonight&hide_border=true" height="180em"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-46&layout=compact&theme=tokyonight&hide_border=true" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=s-k-46&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-46&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 </p>
-
----
 
 ## 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=s-k-46&theme=tokyonight&hide_border=true"/>
 </p>
-
----
-
-## 🏆 Certifications
-
-| 🎓 Certification | 🏢 Organization |
-|:---|:---|
-| Python Full Stack Development | QSpiders |
-| Cloud Computing Internship | DLK Tech |
-| Java Development | Greens Technology |
-| Business Intelligence Using Power BI | Skill Nation |
 
 ---
 

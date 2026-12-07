@@ -127,49 +127,77 @@ AI/ML Dataset Quality Assurance
 
 ---
 
+
+<!-- ================= INTERNSHIP EXPERIENCE ================= -->
+
 <h2 align="center">🚀 INTERNSHIP EXPERIENCE</h2>
 
-<h3>RAAGAA Value Add Technologies Pvt Ltd</h3>
+<h3 align="center">RAAGAA Value Add Technologies Pvt Ltd</h3>
 
-**Intern | July 2025 – October 2025**
+<p align="center">
+  <b>Intern | July 2025 – October 2025</b>
+</p>
 
-<table>
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="middle">
 
 <h3>🏸 Badminton Membership Chatbot</h3>
 
-- AI chatbot using OpenAI API.
-- GPay payment integration.
-- Email confirmation.
-- MySQL chat storage.
+<p align="center">
+  AI chatbot using OpenAI API.
+</p>
+<p align="center">
+  GPay payment integration.
+</p>
+<p align="center">
+  Email confirmation.
+</p>
+<p align="center">
+  MySQL chat storage.
+</p>
 
 </td>
-<td width="50%" valign="top">
+
+<td width="50%" align="center" valign="middle">
 
 <h3>🎾 Pickleball Detection</h3>
 
-- YOLOv11 object detection.
-- Bat, ball and player tracking.
-- Video analytics.
-- Annotated video exports.
+<p align="center">
+  YOLOv11 object detection.
+</p>
+<p align="center">
+  Bat, ball and player tracking.
+</p>
+<p align="center">
+  Video analytics.
+</p>
+<p align="center">
+  Annotated video exports.
+</p>
 
 </td>
 </tr>
+
 <tr>
-<td colspan="2">
+<td colspan="2" align="center" valign="middle">
 
 <h3>🌐 WordPress Webpage Development</h3>
 
-- Responsive webpage development using Gutenberg.
-- Plugin customization, tabs and image display.
-- Interactive layouts and transitions.
+<p align="center">
+  Responsive webpage development using Gutenberg.
+</p>
+<p align="center">
+  Plugin customization, tabs and image display.
+</p>
+<p align="center">
+  Interactive layouts and transitions.
+</p>
 
 </td>
 </tr>
 </table>
 
----
 
 <!-- ================= PROJECTS ================= -->
 

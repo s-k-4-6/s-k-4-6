@@ -116,35 +116,17 @@ AI/ML Dataset Quality Assurance
 **Associate | November 2025 – Present**
 
 <code>AI/ML DATA ANNOTATION & QUALITY ASSURANCE</code>
-
-<p align="center">
-  Working with V7 Darwin and CVAT for image and video annotation.
-</p>
-
-<p align="center">
-  Handling bounding boxes, polygons, segmentation and keypoints.
-</p>
-
-<p align="center">
-  Managing structured datasets and performing quality validation.
-</p>
-
-<p align="center">
-  Working with Multimango for text, image and structured data annotation.
-</p>
-
-<p align="center">
-  Supporting AI/ML model development through dataset QA.
-</p>
-
-<p align="center">
-  Experience with skeleton annotation and airborne skier datasets.
-</p>
-
-<p align="center">
-  Using Kitaboo for eBook structuring and layout validation.
-</p>
-
+<div align="center">
+  <ul align="left">
+    <li>Working with V7 Darwin and CVAT for image and video annotation.</li>
+    <li>Handling bounding boxes, polygons, segmentation and keypoints.</li>
+    <li>Managing structured datasets and performing quality validation.</li>
+    <li>Working with Multimango for text, image and structured data annotation.</li>
+    <li>Supporting AI/ML model development through dataset QA.</li>
+    <li>Experience with skeleton annotation and airborne skier datasets.</li>
+    <li>Using Kitaboo for eBook structuring and layout validation.</li>
+  </ul>
+</div>
 
 ---
 

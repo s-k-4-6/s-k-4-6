@@ -1,139 +1,196 @@
-<div align="center">
+# 👋 Hi, I'm Saran Karthik PS
 
-# Hi 👋, I'm Saran Karthik PS
+### Associate Software Engineer | Python Full Stack Developer | AI & Computer Vision Enthusiast
 
-### Aspiring Associate Software Engineer | Python Full Stack Developer
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&height=50&lines=Python+Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Computer+Vision+%7C+YOLOv11;Software+Development+%7C+Quality+Assurance;Turning+Ideas+Into+Technology](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=750\&height=50\&lines=Python+Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Computer+Vision+%7C+YOLOv11;Software+Development+%7C+Quality+Assurance;Turning+Ideas+Into+Technology)" alt="Typing SVG" />
+\</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=26&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Python+Full+Stack+Developer;Django+%7C+SQL+%7C+REST+APIs;AI+%26+Computer+Vision+Enthusiast;Building+Real+Projects+%7C+Always+Learning" />
-
-[[Portfolio](https://img.shields.io/badge/Portfolio-Live-00F7FF?style=for-the-badge&logo=vercel&logoColor=white)](https://saran-karthik-46.vercel.app/)
-[[LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarankarthik46)
-[[【entity-GitHub¦canonical_name=GitHub】](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/s-k-46)
-[[Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarankarthikparthipan@gmail.com)
-
-</div>
+\<p align="center">
+&#x20; \<a href="[https://saran-karthik-46.vercel.app/](https://saran-karthik-46.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit_My_Website-00D9FF?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-00D9FF?style=for-the-badge)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/sarankarthik46](https://www.linkedin.com/in/sarankarthik46)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/s-k-4-6](https://github.com/s-k-4-6)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-Follow-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:sarankarthikparthipan\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-> Aspiring **Associate Software Engineer** with a strong foundation in **Python Full Stack Development** — Django, SQL, HTML/CSS/JS. Trained in **Agile methodologies** & **SDLC**. Eager to contribute to development and QA by building scalable, high-performing, bug-free software.
+I'm a Computer Science graduate passionate about building software applications and exploring Artificial Intelligence, Machine Learning, and Computer Vision.
 
-- 💻 **Python Full Stack Developer** — Django, SQL, HTML, CSS, JavaScript
-- 🌱 Currently learning **Advanced Django & AI Integration**
-- 🤖 Built projects with **YOLOv11 Object Detection**
-- 🧠 Experience in **AI Data Annotation & QA** for production ML datasets
-- 🎓 **B.E Computer Science** — Panimalar Institute of Technology, Chennai | GPA: 7.89
-- 🎯 Goal: Associate Software Engineer role in a fast-paced collaborative team
+Currently working as an **Associate at Hurix Systems**, contributing to AI/ML dataset preparation, annotation quality assurance, data validation, and eBook quality processes.
 
----
+I also have a foundation in Python Full Stack Development, Django, SQL, and web technologies, with hands-on project experience in AI integration and YOLOv11-based object detection.
 
-## 🛠 Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql,git,github,vscode,wordpress,postman" />
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/YOLOv11-FF6F00?style=flat-square&logo=ultralytics&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-</p>
+- 💻 Interested in Python Development and Software Engineering
+- 🤖 Exploring Artificial Intelligence & Computer Vision
+- 🧠 Experience in AI/ML data operations and quality validation
+- 🏸 Built an AI-powered membership chatbot
+- 🎯 Focused on continuous learning and practical problem-solving
 
 ---
 
-## 💼 Experience
+## 🛠️ Technical Skills
 
-### 🏢 Hurix Systems Private Limited, Chennai
-**Associate** | `Nov 2025 – Present`
+### 💻 Programming & Development
 
-- 🏷️ Hands-on experience with **V7 Darwin** and **CVAT** for image/video annotation — bounding boxes, polygons, segmentation, keypoints
-- 📦 Annotated and managed large-scale datasets with high accuracy, following strict quality guidelines
-- 📝 Experience in text, image & structured data annotation using **Multimango** — entity recognition, classification, sentiment tagging
-- ✅ Performed QA validation to ensure reliable datasets for AI/ML model training
-- ⛷️ Worked on specialized projects including **skeleton annotation (rodeo racing)** and **skier annotation (airborne datasets)**
-- 📚 Experience with **Kitaboo** for eBook structuring, reading order & layout validation
-- 🤝 Collaborated with teams to meet project timelines and maintain annotation standards
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,java,django,html,css,javascript,php,mysql](https://skillicons.dev/icons?i=python,java,django,html,css,javascript,php,mysql)" />
+\</p>
 
-### 🏢 RAAGAA Value Add Technologies Pvt Ltd, Chennai
-**Internship** | `July 2025 – Oct 2025`
+### 🤖 AI, Machine Learning & Computer Vision
 
-#### 🏸 Badminton Membership Chatbot using AI Integration
-- 🤖 Developed an AI-powered badminton membership chatbot using HTML, CSS & OpenAI API
-- 💳 【entity-GPay¦canonical_name=GPay】 integration, email confirmation & MySQL chat storage for seamless registration
+\<p>
+\<img src="[https://img.shields.io/badge/YOLOv11-Object_Detection-FF6F00?style=for-the-badge&logo=ultralytics&logoColor=white](https://img.shields.io/badge/YOLOv11-Object_Detection-FF6F00?style=for-the-badge\&logo=ultralytics\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/OpenAI-API_Integration-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-API_Integration-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Computer_Vision-Image_Analytics-00A98F?style=for-the-badge](https://img.shields.io/badge/Computer_Vision-Image_Analytics-00A98F?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Machine_Learning-Data_Preparation-0078D4?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-Data_Preparation-0078D4?style=for-the-badge)" />
+\</p>
 
-#### 🎾 Pickleball Object Detection System using YOLOv11
-- 🏓 Built a Pickleball object detection system using YOLOv11 to track bat, ball & players in real-time
-- 📹 Video analytics with annotated export for improved accuracy & insights
+### 🔍 AI Data Operations & Quality Assurance
 
-#### 🌐 Webpage Development using WordPress Block Editor and Plugins
-- 🎨 Designed & developed a responsive WordPress site using Gutenberg with interactive layouts, modern UI & customized plugins for tab navigation, image display & smooth content transitions
+\<p> \<img src="[https://img.shields.io/badge/V7_Darwin-Image\_%26_Video_Annotation-6C63FF?style=flat-square](https://img.shields.io/badge/V7_Darwin-Image_%26_Video_Annotation-6C63FF?style=flat-square)" /> \<img src="[https://img.shields.io/badge/CVAT-Computer_Vision_Tool-00A98F?style=flat-square](https://img.shields.io/badge/CVAT-Computer_Vision_Tool-00A98F?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Data_QA-Quality_Validation-0088CC?style=flat-square](https://img.shields.io/badge/Data_QA-Quality_Validation-0088CC?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Structured_Data-Classification-7952B3?style=flat-square](https://img.shields.io/badge/Structured_Data-Classification-7952B3?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Keypoints-Skeleton_Annotation-FF8C42?style=flat-square](https://img.shields.io/badge/Keypoints-Skeleton_Annotation-FF8C42?style=flat-square)" /> \</p>
+
+### ⚙️ Tools & Platforms
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman](https://skillicons.dev/icons?i=git,github,vscode,wordpress,postman)" />
+\</p>
 
 ---
 
-## 📌 Projects
+## 💼 Professional Experience
 
-### 🏥 Role of Explainable AI in Healthcare
-**Python • Decision Trees • HTML • CSS • JavaScript**
-> Explored Explainable AI (XAI) to enhance transparency, trust & clinical decision-making in healthcare, making AI models more interpretable, accountable & compliant.
+### 🏢 Hurix Systems Private Limited
+
+**Associate | November 2025 – Present | Chennai, India**
+
+Working on AI/ML data operations, dataset quality, and digital content validation.
+
+- Experience with V7 Darwin and CVAT for image and video data annotation.
+- Worked with bounding boxes, polygons, segmentation, keypoints, and skeleton-based annotation.
+- Performed quality assurance and validation to maintain dataset accuracy and consistency.
+- Worked on specialized datasets involving sports and airborne activity analysis.
+- Experience with structured data processing, classification, and text-based data tasks.
+- Used Kitaboo for eBook structuring, reading order, and layout validation.
+
+### 🏢 RAAGAA Value Add Technologies Pvt. Ltd.
+
+**Python / Web Development Intern | July 2025 – October 2025 | Chennai, India**
+
+**Key Contributions:**
+
+- Developed an AI-powered badminton membership chatbot using HTML, CSS, and OpenAI API.
+- Integrated GPay payment workflow, email confirmation, and MySQL chat storage.
+- Developed a Pickleball object detection solution using YOLOv11.
+- Worked on video analytics to track players, bats, and balls.
+- Developed responsive WordPress pages using Gutenberg and customized plugins.
+
+---
+
+## 🚀 Featured Projects
+
+### 🏸 AI-Powered Badminton Membership Chatbot
+
+**Tech:** HTML | CSS | OpenAI API | MySQL
+
+- Developed an interactive chatbot for badminton membership registration.
+- Integrated AI-powered conversations using OpenAI API.
+- Implemented payment workflow and email confirmation.
+- Stored chat information using MySQL.
+
+### 🎾 Pickleball Object Detection System
+
+**Tech:** Python | YOLOv11 | Computer Vision
+
+- Developed an object detection system for pickleball video analysis.
+- Identified and tracked players, bats, and balls.
+- Generated annotated video outputs for analysis.
+
+### 🏥 Explainable AI in Healthcare
+
+**Tech:** Python | Decision Trees | HTML | CSS | JavaScript
+
+- Explored Explainable AI techniques for transparent healthcare predictions.
+- Used Decision Trees to improve model interpretability.
+- Designed a web interface to present prediction results.
 
 ### ☁️ Data Leakage Detection Using Cloud Computing
-**PHP • JavaScript • HTML • CSS • Cloud Computing**
-> Implemented a secure system that tracked data access anomalies, **reducing unauthorized access incidents by 40%.**
+
+**Tech:** PHP | JavaScript | HTML | CSS | Cloud Computing
+
+- Developed a system to monitor suspicious data access activities.
+- Implemented anomaly detection and access restriction mechanisms.
+- Applied security measures to protect sensitive information.
+- Reported a 40% reduction in unauthorized access incidents in the project evaluation.
 
 ---
 
 ## 🎓 Education
 
-| Degree | Institute | Year | Details |
-| :--- | :--- | :--- | :--- |
-| **B.E - Computer Science & Engineering** | Panimalar Institute of Technology, Chennai | 2020 – 2024 | GPA: **7.89** |
-| Higher Secondary (12th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2019 – 2020 | - |
-| SSLC (10th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2017 – 2018 | - |
+**B.E. Computer Science and Engineering**
+
+Panimalar Institute of Technology, Chennai
+
+2020 – 2024 | CGPA: 7.89 / 10
 
 ---
 
-## 📊 【entity-GitHub¦canonical_name=GitHub】 Stats
+## 📜 Certifications
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=s-k-46&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180em"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-46&layout=compact&theme=tokyonight&hide_border=true" height="180em"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=s-k-46&theme=tokyonight&hide_border=true" />
-</p>
+| Certification                        | Institution       | Year |
+| ------------------------------------ | ----------------- | ---- |
+| Python Full Stack Development        | QSpiders          | 2024 |
+| Business Intelligence Using Power BI | Skill Nation      | 2024 |
+| Java Development                     | Greens Technology | 2023 |
+| Cloud Computing Internship           | DLK Tech          | 2022 |
 
 ---
 
-## 🏆 Certifications
+## 📊 GitHub Analytics
 
-| Certification | Provider | Year |
-| :--- | :--- | :--- |
-| Python Full Stack Development | QSpiders | Aug 2024 |
-| Business Intelligence Using Power BI | Skill Nation | Aug 2024 |
-| Java Development | Greens Technology | Oct 2023 |
-| Cloud Computing Internship | DLK Tech | Aug 2022 |
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=s-k-4-6&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=s-k-4-6\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-4-6&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-4-6\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-<a href="https://github.com/s-k-46" target="blank"><img src="https://skillicons.dev/icons?i=github" height="45" /></a>
-<a href="https://www.linkedin.com/in/sarankarthik46" target="blank"><img src="https://skillicons.dev/icons?i=linkedin" height="45" /></a>
-<a href="mailto:sarankarthikparthipan@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" /></a>
-<a href="https://saran-karthik-46.vercel.app/" target="blank"><img src="https://skillicons.dev/icons?i=vercel" height="45" /></a>
-</p>
-
-<p align="center">
-<i>“Always Learning. Always Building.”</i> 🚀
-</p>
+\<p align="center">
+&#x20; \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=s-k-4-6&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=s-k-4-6\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=s-k-46&label=Profile%20views&color=00F7FF&style=flat" alt="profile views" />
-</p>
+
+## 🤝 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/sarankarthik46](https://www.linkedin.com/in/sarankarthik46)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:sarankarthikparthipan\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Send_Email-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Send_Email-EA4335?style=for-the-badge\&logo=gmail)" />
+&#x20; \</a>
+&#x20; \<a href="[https://saran-karthik-46.vercel.app/](https://saran-karthik-46.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-00D9FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-00D9FF?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<b>💡 Learn • Build • Innovate • Grow\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=s-k-4-6&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=s-k-4-6\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Building today. Innovating tomorrow."\</i>
+\</p>

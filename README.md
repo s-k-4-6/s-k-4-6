@@ -30,6 +30,9 @@
 
 <!-- ================= ABOUT ================= -->
 
+
+<!-- ================= ABOUT ME ================= -->
+
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <p align="center">
@@ -38,34 +41,46 @@
   annotation and quality assurance.
 </p>
 
-<table>
+<br>
+
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="middle">
 
-**⚡ Professional Profile**
+<h3>⚡ Professional Profile</h3>
 
-- Python Full Stack Development
-- Django and SQL
-- AI & Computer Vision
-- Image and Video Data Annotation
-- AI/ML Dataset Quality Assurance
+Python Full Stack Development
+
+Django and SQL
+
+AI & Computer Vision
+
+Image and Video Data Annotation
+
+AI/ML Dataset Quality Assurance
 
 </td>
-<td width="50%" valign="top">
 
-**🎯 Quick Information**
+<td width="50%" align="center" valign="middle">
 
-- 🎓 B.E. Computer Science – 2024
-- 🏢 Associate at Hurix Systems
-- 📍 Chennai, India
-- 💡 Interested in Software & AI
-- 🌐 Portfolio Developer
+<h3>🎯 Quick Information</h3>
+
+🎓 B.E. Computer Science – 2024
+
+🏢 Associate at Hurix Systems
+
+📍 Chennai, India
+
+💡 Interested in Software & AI
+
+🌐 Portfolio Developer
 
 </td>
 </tr>
 </table>
 
----
+<br>
+
 
 <!-- ================= TECH STACK ================= -->
 

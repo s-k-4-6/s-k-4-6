@@ -50,7 +50,7 @@
 - AI/ML Dataset Quality Assurance
 
 </td>
-<td width="50%" valign="top">
+<td width="50%"<align="center" valign="top">
 
 **🎯 Quick Information**
 

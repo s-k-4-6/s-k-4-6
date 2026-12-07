@@ -144,7 +144,6 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 - ☕ Java Development – Greens Technology (October 2023)
 - 📊 Business Intelligence Using Power BI – Skill Nation (August 2024)
 
----
 
 ## 📊 GitHub Statistics
 
@@ -155,13 +154,13 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 
 ---
 
-## 🔥 GitHub Streak
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=s-k-46&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=s-k-46&theme=radical&hide_border=true&border_radius=12" height="200"/>
 </p>
 
----
+
 
 ## 🤝 Connect With Me
 

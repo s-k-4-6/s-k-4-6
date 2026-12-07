@@ -1,5 +1,4 @@
 
-
 <!-- ================= HERO SECTION ================= -->
 
 <p align="center">
@@ -30,9 +29,6 @@
 
 <!-- ================= ABOUT ================= -->
 
-
-<!-- ================= ABOUT ME ================= -->
-
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <p align="center">
@@ -41,46 +37,34 @@
   annotation and quality assurance.
 </p>
 
-<br>
-
-
+<table>
 <tr>
-<td width="50%" valign="middle">
+<td width="50%" valign="top">
 
-<h3>⚡ Professional Profile</h3>
+**⚡ Professional Profile**
 
-Python Full Stack Development
-
-Django and SQL
-
-AI & Computer Vision
-
-Image and Video Data Annotation
-
-AI/ML Dataset Quality Assurance
+- Python Full Stack Development
+- Django and SQL
+- AI & Computer Vision
+- Image and Video Data Annotation
+- AI/ML Dataset Quality Assurance
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%"  valign="middle">
+**🎯 Quick Information**
 
-<h3>🎯 Quick Information</h3>
-
-🎓 B.E. Computer Science – 2024
-
-🏢 Associate at Hurix Systems
-
-📍 Chennai, India
-
-💡 Interested in Software & AI
-
-🌐 Portfolio Developer
+- 🎓 B.E. Computer Science – 2024
+- 🏢 Associate at Hurix Systems
+- 📍 Chennai, India
+- 💡 Interested in Software & AI
+- 🌐 Portfolio Developer
 
 </td>
 </tr>
 </table>
 
-<br>
-
+---
 
 <!-- ================= TECH STACK ================= -->
 
@@ -116,91 +100,60 @@ AI/ML Dataset Quality Assurance
 **Associate | November 2025 – Present**
 
 <code>AI/ML DATA ANNOTATION & QUALITY ASSURANCE</code>
-<div align="center">
-  <ul align="left">
-    <li>Working with V7 Darwin and CVAT for image and video annotation.</li>
-    <li>Handling bounding boxes, polygons, segmentation and keypoints.</li>
-    <li>Managing structured datasets and performing quality validation.</li>
-    <li>Working with Multimango for text, image and structured data annotation.</li>
-    <li>Supporting AI/ML model development through dataset QA.</li>
-    <li>Experience with skeleton annotation and airborne skier datasets.</li>
-    <li>Using Kitaboo for eBook structuring and layout validation.</li>
-  </ul>
-</div>
+
+- Working with V7 Darwin and CVAT for image and video annotation.
+- Handling bounding boxes, polygons, segmentation and keypoints.
+- Managing structured datasets and performing quality validation.
+- Working with Multimango for text, image and structured data annotation.
+- Supporting AI/ML model development through dataset QA.
+- Experience with skeleton annotation and airborne skier datasets.
+- Using Kitaboo for eBook structuring and layout validation.
 
 ---
 
-
-<!-- ================= INTERNSHIP EXPERIENCE ================= -->
-
 <h2 align="center">🚀 INTERNSHIP EXPERIENCE</h2>
 
-<h3 align="center">RAAGAA Value Add Technologies Pvt Ltd</h3>
+<h3>RAAGAA Value Add Technologies Pvt Ltd</h3>
 
-<p align="center">
-  <b>Intern | July 2025 – October 2025</b>
-</p>
+**Intern | July 2025 – October 2025**
 
-<table align="center">
+<table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
 <h3>🏸 Badminton Membership Chatbot</h3>
 
-<p align="center">
-  AI chatbot using OpenAI API.
-</p>
-<p align="center">
-  GPay payment integration.
-</p>
-<p align="center">
-  Email confirmation.
-</p>
-<p align="center">
-  MySQL chat storage.
-</p>
+- AI chatbot using OpenAI API.
+- GPay payment integration.
+- Email confirmation.
+- MySQL chat storage.
 
 </td>
-
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
 <h3>🎾 Pickleball Detection</h3>
 
-<p align="center">
-  YOLOv11 object detection.
-</p>
-<p align="center">
-  Bat, ball and player tracking.
-</p>
-<p align="center">
-  Video analytics.
-</p>
-<p align="center">
-  Annotated video exports.
-</p>
+- YOLOv11 object detection.
+- Bat, ball and player tracking.
+- Video analytics.
+- Annotated video exports.
 
 </td>
 </tr>
-
 <tr>
-<td colspan="2" align="center" valign="middle">
+<td colspan="2">
 
 <h3>🌐 WordPress Webpage Development</h3>
 
-<p align="center">
-  Responsive webpage development using Gutenberg.
-</p>
-<p align="center">
-  Plugin customization, tabs and image display.
-</p>
-<p align="center">
-  Interactive layouts and transitions.
-</p>
+- Responsive webpage development using Gutenberg.
+- Plugin customization, tabs and image display.
+- Interactive layouts and transitions.
 
 </td>
 </tr>
 </table>
 
+---
 
 <!-- ================= PROJECTS ================= -->
 

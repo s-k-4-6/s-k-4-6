@@ -1,44 +1,194 @@
 
+<div align="center">
 
-# Hi 👋, I'm Saran
+# 👋 Hi, I'm Saran Karthik
 
-### Aspiring Python Full Stack Developer | Chennai, India 🇮🇳
+### Aspiring Associate Software Engineer | Python Full Stack Developer
 
-Clean, working web apps build panradhu enakku pidikkum. Ippo Bangalore la fresher/junior developer role ku try panren.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Django+Developer;AI+%26+Data+Annotation+Enthusiast;Always+Learning+New+Things" />
 
-## 🔭 What I'm Up To
+<br/>
 
-- 🛠️ Building full stack projects with Python and JavaScript
-- 📚 Learning: Django, REST APIs, System Design basics
-- 🌱 Improving my DSA and problem solving
-- 💼 Open to fresher / junior developer opportunities
+<a href="https://saran-karthik-ps.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00D9FF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/sarankarthik46">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:sarankarthikparthipan@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/s-k-46">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-## 🧰 Tech Stack
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+---
 
-*(Unga real skills ku match aagura badges mattum vachikonga, extra ah remove pannidunga.)*
+## 🚀 About Me
 
-## 🚀 Featured Projects
+<table>
+<tr>
+<td width="60%">
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Project 1](https://github.com/s-k-4-6/repo-name) | Oru line description | Python, Flask |
-| [Project 2](https://github.com/s-k-4-6/repo-name) | Oru line description | JavaScript, HTML, CSS |
-| [Project 3](https://github.com/s-k-4-6/repo-name) | Oru line description | Python, MySQL |
+- 💻 Aspiring Associate Software Engineer
+- 🌱 Currently learning **Advanced Django & AI Integration**
+- 🤖 Worked on **YOLOv11 Object Detection Projects**
+- 🧠 Experience in **AI Data Annotation & QA**
+- 📫 Reach me at: **sarankarthikparthipan@gmail.com**
+- 🌐 Portfolio: [Visit Portfolio](https://saran-karthik-ps.vercel.app/)
+- 🔗 LinkedIn: [sarankarthik46](https://www.linkedin.com/in/sarankarthik46)
 
-## 📊 GitHub Stats
+</td>
+<td width="40%" align="center">
 
-![Saran's GitHub stats](https://github-readme-stats.vercel.app/api?username=s-k-4-6&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-4-6&layout=compact)
+<img src="https://github-readme-stats.vercel.app/api?username=s-k-46&show_icons=true&theme=tokyonight&hide_border=true" width="100%"/>
 
-## 📫 Let's Connect
+</td>
+</tr>
+</table>
 
-- 🌐 Portfolio: [saran-karthik-ps.vercel.app](https://saran-karthik-ps.vercel.app)
-- 💼 LinkedIn: [your-linkedin-link](https://linkedin.com/in/your-profile)
-- 📧 Email: your-email@example.com
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Programming & Development
+
+<img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv11-111F68?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+</div>
+
+---
+
+## 📌 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏸 Badminton Membership Chatbot
+
+- AI-powered chatbot with OpenAI API integration
+- Payment integration using GPay
+- Email confirmation
+- MySQL chat storage
+
+</td>
+<td width="50%">
+
+### 🎾 Pickleball Object Detection System
+
+- Built using **YOLOv11**
+- Real-time tracking of bat, ball, and players
+- Video analytics
+- Annotated video export
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ☁️ Data Leakage Detection Using Cloud Computing
+
+- Detected unauthorized data access anomalies
+- Improved data security monitoring
+
+</td>
+<td width="50%">
+
+### 🏥 Explainable AI in Healthcare
+
+- Focused on interpretable AI models
+- Improved transparency in clinical decision-making
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Professional Experience
+
+<details open>
+<summary><b>🏢 Hurix Systems Private Limited — Associate</b></summary>
+
+<br/>
+
+- Image & Video Annotation using **V7 Darwin and CVAT**
+- Bounding Boxes, Segmentation, Keypoints
+- QA validation for AI/ML datasets
+- Skeleton & airborne skier annotation projects
+
+</details>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=s-k-46&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s-k-46&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=s-k-46&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🏆 Certifications
+
+<div align="center">
+
+| Certification | Organization |
+|:---|:---|
+| 🐍 Python Full Stack Development | QSpiders |
+| ☁️ Cloud Computing Internship | DLK Tech |
+| ☕ Java Development | Greens Technology |
+| 📊 Business Intelligence Using Power BI | Skill Nation |
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/s-k-46">
+<img src="https://skillicons.dev/icons?i=github" width="45"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/sarankarthik46">
+<img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:sarankarthikparthipan@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="45"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+<img src="https://komarev.com/ghpvc/?username=s-k-46&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge" />
+
+</div>

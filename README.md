@@ -1,4 +1,5 @@
 
+
 <!-- ================= HERO SECTION ================= -->
 
 <p align="center">
@@ -15,13 +16,13 @@
 
 <p align="center">
   <a href="https://saran-karthik-46.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-00C9FF?style=for-the-badge&labelColor=101828"/>
+    <img src="https://img.shields.io/badge/🌐_Portfolio-00C9FF?style=for-the-badge&labelColor=101828"/>
   </a>
   <a href="https://www.linkedin.com/in/sarankarthik46">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
   </a>
   <a href="mailto:sarankarthikparthipan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Lets_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -37,37 +38,28 @@
   annotation and quality assurance.
 </p>
 
-<table align="center">
+<table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
-<h3>⚡ Professional Profile</h3>
+**⚡ Professional Profile**
 
-Python Full Stack Development
-
-Django and SQL
-
-AI & Computer Vision
-
-Image and Video Data Annotation
-
-AI/ML Dataset Quality Assurance
+- Python Full Stack Development
+- Django and SQL
+- AI & Computer Vision
+- Image and Video Data Annotation
+- AI/ML Dataset Quality Assurance
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%" align="center" valign="middle">
+**🎯 Quick Information**
 
-<h3>🎯 Quick Information</h3>
-
-🎓 B.E. Computer Science – 2024
-
-🏢 Associate at Hurix Systems
-
-📍 Chennai, India
-
-💡 Interested in Software & AI
-
-🌐 Portfolio Developer
+- 🎓 B.E. Computer Science – 2024
+- 🏢 Associate at Hurix Systems
+- 📍 Chennai, India
+- 💡 Interested in Software & AI
+- 🌐 Portfolio Developer
 
 </td>
 </tr>
@@ -104,91 +96,59 @@ AI/ML Dataset Quality Assurance
 
 <h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
 
-<h3 align="center">🏢 Hurix Systems Private Limited</h3>
+<h3>🏢 Hurix Systems Private Limited</h3>
 
-<p align="center">
-  <b>Associate | November 2025 – Present</b>
-</p>
+**Associate | November 2025 – Present**
 
-<p align="center">
-  <code>AI/ML DATA ANNOTATION & QUALITY ASSURANCE</code>
-</p>
+<code>AI/ML DATA ANNOTATION & QUALITY ASSURANCE</code>
 
-<p align="center">
-  Working with V7 Darwin and CVAT for image and video annotation.
-</p>
-<p align="center">
-  Handling bounding boxes, polygons, segmentation and keypoints.
-</p>
-<p align="center">
-  Managing structured datasets and performing quality validation.
-</p>
-<p align="center">
-  Working with Multimango for text, image and structured data annotation.
-</p>
-<p align="center">
-  Supporting AI/ML model development through dataset QA.
-</p>
-<p align="center">
-  Experience with skeleton annotation and airborne skier datasets.
-</p>
-<p align="center">
-  Using Kitaboo for eBook structuring and layout validation.
-</p>
+- Working with V7 Darwin and CVAT for image and video annotation.
+- Handling bounding boxes, polygons, segmentation and keypoints.
+- Managing structured datasets and performing quality validation.
+- Working with Multimango for text, image and structured data annotation.
+- Supporting AI/ML model development through dataset QA.
+- Experience with skeleton annotation and airborne skier datasets.
+- Using Kitaboo for eBook structuring and layout validation.
 
 ---
 
-<!-- ================= INTERNSHIP ================= -->
-
 <h2 align="center">🚀 INTERNSHIP EXPERIENCE</h2>
 
-<h3 align="center">RAAGAA Value Add Technologies Pvt Ltd</h3>
+<h3>RAAGAA Value Add Technologies Pvt Ltd</h3>
 
-<p align="center">
-  <b>Intern | July 2025 – October 2025</b>
-</p>
+**Intern | July 2025 – October 2025**
 
-<table align="center">
+<table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
 <h3>🏸 Badminton Membership Chatbot</h3>
 
-AI chatbot using OpenAI API.
-
-GPay payment integration.
-
-Email confirmation.
-
-MySQL chat storage.
+- AI chatbot using OpenAI API.
+- GPay payment integration.
+- Email confirmation.
+- MySQL chat storage.
 
 </td>
-
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
 <h3>🎾 Pickleball Detection</h3>
 
-YOLOv11 object detection.
-
-Bat, ball and player tracking.
-
-Video analytics.
-
-Annotated video exports.
+- YOLOv11 object detection.
+- Bat, ball and player tracking.
+- Video analytics.
+- Annotated video exports.
 
 </td>
 </tr>
-
 <tr>
-<td colspan="2" align="center">
+<td colspan="2">
 
 <h3>🌐 WordPress Webpage Development</h3>
 
-Responsive webpage development using Gutenberg.
-
-Plugin customization, tabs and image display.
-
-Interactive layouts and transitions.
+- Responsive webpage development using Gutenberg.
+- Plugin customization, tabs and image display.
+- Interactive layouts and transitions.
 
 </td>
 </tr>
@@ -200,49 +160,30 @@ Interactive layouts and transitions.
 
 <h2 align="center">🧩 FEATURED PROJECTS</h2>
 
-<table align="center">
+<table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
 <h3>🏥 Explainable AI in Healthcare</h3>
 
 Exploring interpretable AI models for transparency and trust in clinical decision-making.
 
-<br>
+**Tech Stack**
 
-<b>Tech Stack</b>
-
-<p>
-  <code>Python</code>
-  <code>Decision Trees</code>
-  <code>HTML</code>
-  <code>CSS</code>
-  <code>JavaScript</code>
-</p>
+`Python` `Decision Trees` `HTML` `CSS` `JavaScript`
 
 </td>
-
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="top">
 
 <h3>☁️ Data Leakage Detection</h3>
 
 Cloud-based monitoring system designed to detect unauthorized data access anomalies.
 
-<br>
+**Tech Stack**
 
-<b>Tech Stack</b>
+`PHP` `JavaScript` `HTML` `CSS` `Cloud Computing`
 
-<p>
-  <code>PHP</code>
-  <code>JavaScript</code>
-  <code>HTML</code>
-  <code>CSS</code>
-  <code>Cloud Computing</code>
-</p>
-
-<b>Project Result</b>
-
-<p>Reduced unauthorized access incidents by 40%.</p>
+**Project Result:** Reduced unauthorized access incidents by 40%.
 
 </td>
 </tr>
@@ -254,28 +195,11 @@ Cloud-based monitoring system designed to detect unauthorized data access anomal
 
 <h2 align="center">🎓 EDUCATION</h2>
 
-<table align="center">
-<tr>
-<th align="center">Qualification</th>
-<th align="center">Institution</th>
-<th align="center">Year</th>
-</tr>
-<tr>
-<td align="center">B.E. Computer Science & Engineering</td>
-<td align="center">Panimalar Institute of Technology</td>
-<td align="center">2020–2024</td>
-</tr>
-<tr>
-<td align="center">HSC</td>
-<td align="center">Sri Sankara Vidyalaya Matriculation Hr. Sec. School</td>
-<td align="center">2019–2020</td>
-</tr>
-<tr>
-<td align="center">SSLC</td>
-<td align="center">Sri Sankara Vidyalaya Matriculation Hr. Sec. School</td>
-<td align="center">2017–2018</td>
-</tr>
-</table>
+| Qualification | Institution | Year |
+|:---|:---|:---:|
+| B.E. Computer Science & Engineering | Panimalar Institute of Technology | 2020–2024 |
+| HSC | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2019–2020 |
+| SSLC | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2017–2018 |
 
 <p align="center">
   <img src="https://img.shields.io/badge/CGPA-7.89-00C9FF?style=for-the-badge"/>
@@ -287,31 +211,26 @@ Cloud-based monitoring system designed to detect unauthorized data access anomal
 
 <h2 align="center">🏆 CERTIFICATIONS</h2>
 
-<table align="center">
+<table>
 <tr>
-<th align="center">Certification</th>
-<th align="center">Organization</th>
-<th align="center">Year</th>
+<td>🐍 Python Full Stack Development</td>
+<td>QSpiders</td>
+<td>August 2024</td>
 </tr>
 <tr>
-<td align="center">🐍 Python Full Stack Development</td>
-<td align="center">QSpiders</td>
-<td align="center">August 2024</td>
+<td>📊 Business Intelligence Using Power BI</td>
+<td>Skill Nation</td>
+<td>August 2024</td>
 </tr>
 <tr>
-<td align="center">📊 Business Intelligence Using Power BI</td>
-<td align="center">Skill Nation</td>
-<td align="center">August 2024</td>
+<td>☕ Java Development</td>
+<td>Greens Technology</td>
+<td>October 2023</td>
 </tr>
 <tr>
-<td align="center">☕ Java Development</td>
-<td align="center">Greens Technology</td>
-<td align="center">October 2023</td>
-</tr>
-<tr>
-<td align="center">☁️ Cloud Computing Internship</td>
-<td align="center">DLK Tech</td>
-<td align="center">August 2022</td>
+<td>☁️ Cloud Computing Internship</td>
+<td>DLK Tech</td>
+<td>August 2022</td>
 </tr>
 </table>
 

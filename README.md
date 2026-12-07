@@ -43,9 +43,9 @@
 
 <br>
 
-<table align="center">
+
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" valign="middle">
 
 <h3>⚡ Professional Profile</h3>
 
@@ -61,7 +61,7 @@ AI/ML Dataset Quality Assurance
 
 </td>
 
-<td width="50%" align="center" valign="middle">
+<td width="50%"  valign="middle">
 
 <h3>🎯 Quick Information</h3>
 

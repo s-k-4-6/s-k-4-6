@@ -40,7 +40,7 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 ## 🛠️ Technical Skills
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql,php,git,github,vscode,wordpress" />
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,javascript,mysql,php,git,github,vscode,wordpress&theme=dark" />
 </p>
 
 **Programming:** Python
@@ -64,6 +64,7 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 ## 💼 Work Experience
 
 ### 🏢 Hurix Systems Private Limited
+
 **Associate | November 2025 – Present**
 
 **AI/ML Data Annotation & Quality Assurance**
@@ -81,19 +82,23 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 ## 💻 Internship Experience
 
 ### RAAGAA Value Add Technologies Pvt Ltd, Chennai
+
 **Intern | July 2025 – October 2025**
 
 **🏸 Badminton Membership Chatbot**
+
 - Developed an AI-powered chatbot using HTML, CSS and OpenAI API.
 - Integrated GPay payment functionality.
 - Implemented email confirmation and MySQL chat storage.
 
 **🎾 Pickleball Object Detection System**
+
 - Built an object detection system using YOLOv11.
 - Tracked bat, ball and players in real time.
 - Implemented video analytics and annotated result exports.
 
 **🌐 WordPress Webpage Development**
+
 - Developed responsive webpages using WordPress Gutenberg.
 - Customized plugins for tab navigation and image display.
 - Implemented interactive layouts and smooth content transitions.
@@ -103,6 +108,7 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 ## 📌 Projects
 
 ### 🏥 Explainable AI in Healthcare
+
 - Explored Explainable AI to improve transparency and trust.
 - Focused on interpretable AI models for clinical decision-making.
 - Considered accountability and compliance.
@@ -110,6 +116,7 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 **Technologies:** Python, Decision Trees, HTML, CSS, JavaScript
 
 ### ☁️ Data Leakage Detection Using Cloud Computing
+
 - Implemented a system to track data access anomalies.
 - Focused on improving data security and monitoring.
 - Reduced unauthorized access incidents by 40%.
@@ -121,7 +128,7 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 ## 🎓 Education
 
 | Qualification | Institution | Year |
-|---|---|---|
+|:---|:---|:---:|
 | B.E. Computer Science & Engineering | Panimalar Institute of Technology | 2020–2024 |
 | Higher Secondary (12th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2019–2020 |
 | SSLC (10th) | Sri Sankara Vidyalaya Matriculation Hr. Sec. School | 2017–2018 |
@@ -138,9 +145,6 @@ Aspiring **Associate Software Engineer** with a foundation in Python Full Stack 
 - 📊 Business Intelligence Using Power BI – Skill Nation (August 2024)
 
 ---
-
-
-## 📊 GitHub Statistics
 
 ## 📊 GitHub Statistics
 
